@@ -1,0 +1,9 @@
+#Objects
+      It is a existing one , a real thing which perform some actions and have some properties(features). In
+      Programmimg world the memory created when an object is created for a class(blueprint).
+
+
+#Class
+      It is a bluePrint where we define what are the features (properties) and what are the actions Object
+       perform will perform(methods). Think about how we are build building.
+

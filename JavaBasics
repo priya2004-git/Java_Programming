@@ -1,0 +1,22 @@
+#features
+     1.platform independent
+     2.Exception hadling
+     3.avoid complex concepts(properties)
+     4.Memory mamagment and garbage collection
+
+#How java is platform independent?
+        -> we are install IDE(software to run the code) when we complile it ,it converts into your machine
+         suitable machine code which we can't run on differnt platforms(machines).
+        -> But Java runs on every machine(any Os +any version of that OS).
+        ->When we write a java code , first we complied into bytecode then machinecode.
+         high-level to bytecode -done by your compiler and byte to machine done by JVM.
+
+#Why we need to add env variables:
+  Due to this we can run our code anywhere without specifying the path where it is installed.
+
+#JDK(Java Development kit)
+    ->converts high-level to bytecode (compile)
+    ->JRE(Java RunTime environment)- Some helper libaries +JVM(Java Virtual machine)(coverts byte to machine)
+
+#Starting point
+    ->Main class is the entry point to run your code.
