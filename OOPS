@@ -1,9 +1,31 @@
+#OOPS
+1.Class
+2.Objects
+3.polymorphism
+4.Abstraction
+5.Inheritance
+6.Encapsulation
+
 #Objects
       It is a existing one , a real thing which perform some actions and have some properties(features). In
       Programmimg world the memory created when an object is created for a class(blueprint).
-
-
 #Class
       It is a bluePrint where we define what are the features (properties) and what are the actions Object
        perform will perform(methods). Think about how we are build building.
+#Polymorphism
+     *Method overloading
+           same method with either differrnt types or differnt parameters
+     *Method Overriding
+            subClass provide it's own implemetion for the method it already exits in parent class
+#Abstraction
+        Hide the data -how the method executes by using abstract keyword.
+#Encapsulation
+      wrap the methods and params together in a capsule(class).while hiding the data from outside access - control on access and modify.
+#Inheritence
+    *Single Inheritence (one parent-one child)
+    *Multi level inheritence (parent-child-subchild)
+    *Hirarichal inheritence (1 parent multiple childs)
+    *hybrid inheritence (combination of inheritence)
+    *multiple inheritence (2 parents 1 child) (not support due to ambiguity(if 2 parents have same method and child inherite that method java confused which method have to exceute)
+
 
